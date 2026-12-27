@@ -1,16 +1,19 @@
-﻿# HTC Teeter
+﻿# Teeter
 
-目标项目是基于 HTC One X 版 Teeter 的 32 关移植。原项目说明记载，程序为重新编写，图片、声音、图标和关卡取自 HTC 版本。
+一颗钢珠，32 座迷宫。横握设备，轻轻倾斜，让钢珠绕开黑洞，滚进绿色终点。
 
-## 发布状态
+## 游戏画面
 
-此前上传的六关滚珠游戏已撤回。当前仓库中的游戏源码属于该六关版本。32 关版本的源码与安装包尚未在此公开发布。
+MobyGames 收录了 Android 原版的 800 × 480 截图，由 GTramp 于 2012 年提交。可查看[标题画面](https://www.mobygames.com/game/54109/teeter/screenshots/android/538247/)、[早期关卡](https://www.mobygames.com/game/54109/teeter/screenshots/android/538243/)和[完整图集](https://www.mobygames.com/game/54109/teeter/screenshots/)。这些图片用于回顾原版画面。
 
-## 已核对的 32 关安装包
+## 移植版本
 
-| 文件 | 安装包信息 |
-| --- | --- |
-| Teeter-1.0.apk | 最低声明 Android 2.3（API 9），目标 API 35。包含 armeabi-v7a、arm64-v8a、x86 和 x86_64。 |
-| Teeter-1.0.ipa | 声明支持 iPhone 和 iPad，包含 armv7 和 arm64。构建脚本的最低目标分别为 iOS 6.0 和 7.0。 |
+本项目对应 HTC One X 版 Teeter 的 32 关移植。Android 版本通过倾斜控制钢珠，撞墙、落洞和过关会触发震动。iPhone 和 iPad 采用横屏布局，棋盘保持原始比例。
 
-以上为安装包与构建信息，尚未逐版进行设备测试。
+| 本地构建 | 架构 | 部署目标 |
+| --- | --- | --- |
+| Android APK | ARMv7、ARM64、x86、x86_64 | 最低声明 Android 2.0，目标 Android 17；需要 OpenGL ES 2.0 |
+| iPhone / iPad · 32 位 IPA | armv7 | iOS 4.3 起 |
+| iPhone / iPad · 64 位 IPA | arm64 | iOS 7.0 起 |
+
+部署目标来自构建配置，尚未逐版完成真机验证。当前没有公开分发的安装包。

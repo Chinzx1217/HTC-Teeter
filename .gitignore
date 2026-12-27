@@ -1,7 +1,0 @@
-﻿/build/
-/dist/
-/signing/
-__pycache__/
-*.p12
-*.mobileprovision
-
