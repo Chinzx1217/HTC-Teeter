@@ -1,0 +1,7 @@
+source/signing/
+source/build/
+original (HTC, private)/
+__pycache__/
+*.p12
+*.keystore
+*.mobileprovision

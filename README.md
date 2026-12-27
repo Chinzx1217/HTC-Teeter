@@ -21,3 +21,9 @@ MobyGames 收录了 Android 原版的 800 × 480 截图，由 GTramp 于 2012 �
 | iPhone / iPad · 64 位 IPA | arm64 | iOS 7.0 起 |
 
 部署目标来自构建配置，尚未逐版完成真机验证。IPA 安装前需使用适合设备的签名。
+
+## 工程资料
+
+[游戏引擎和关卡表](source/engine) · [Android 工程](source/android) · [iOS 工程](source/ios) · [资源文件](source/assets) · [构建工具](source/tools) · [测试和渲染图](source/test)
+
+[原项目使用说明](docs/原项目使用说明.txt)记录了最初版本的操作方式和目录结构。当前安装包的架构和部署目标见上表。构建脚本使用 Windows 工具链，需按本机安装位置配置 Android SDK、NDK、JDK、iOS SDK 和链接器。iOS 构建还需提供脚本引用的 iOS 符号索引。
